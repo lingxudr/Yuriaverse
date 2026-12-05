@@ -1,44 +1,30 @@
 [
   {
-    "id": "komiku-neko-to-kiss-0",
-    "title": "Neko to Kiss",
-    "image": "https://thumbnail.komiku.org/new/img/images/2026/12/06/20261206002734_251e0d814aab43ea_317ebf46.webp?resize=240,150",
-    "chapter": "Chapter 7",
-    "genre": "Romantis",
-    "updateTime": "2 menit lalu",
+    "id": "komiku-dirt-cheap-0",
+    "title": "Dirt Cheap",
+    "image": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101202434_bbc0530d5489272b_1ddfba20.webp?resize=240,150",
+    "chapter": "Chapter 9",
+    "genre": "Drama",
+    "updateTime": "5 jam lalu",
     "updateBucket": "Hari ini",
-    "detailUrl": "https://komiku.org/manga/neko-to-kiss/",
+    "detailUrl": "https://komiku.org/manga/dirt-cheap/",
     "source": "Komiku",
     "sourceBadge": "K",
-    "canonicalId": "neko-to-kiss",
+    "canonicalId": "dirt-cheap",
     "primaryProvider": "Komiku",
-    "mirrors": [
-      {
-        "provider": "Wurmz",
-        "source": "Wurmz",
-        "sourceBadge": "W",
-        "title": "Neko to Kiss",
-        "detailUrl": "https://wurmz.net/detail/manga/ciuman-dengan-kucing",
-        "image": "https://via.placeholder.com/200x300?text=Neko%20to%20Kiss",
-        "chapter": "Chapter terbaru",
-        "genre": "",
-        "updateTime": "",
-        "updateBucket": ""
-      }
-    ],
-    "duplicateCount": 1,
+    "mirrors": [],
+    "duplicateCount": 0,
     "providers": [
-      "Komiku",
-      "Wurmz"
+      "Komiku"
     ],
-    "latestChapter": "Chapter 7",
+    "latestChapter": "Chapter 9",
     "latestProvider": "Komiku",
-    "latestDetailUrl": "https://komiku.org/manga/neko-to-kiss/",
-    "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/12/06/20261206002734_251e0d814aab43ea_317ebf46.webp?resize=240,150",
-    "latestUpdateTime": "2 menit lalu",
+    "latestDetailUrl": "https://komiku.org/manga/dirt-cheap/",
+    "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101202434_bbc0530d5489272b_1ddfba20.webp?resize=240,150",
+    "latestUpdateTime": "5 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
-    "displayChapter": "Chapter 7",
+    "displayChapter": "Chapter 9",
     "displayProvider": "Komiku",
     "primaryProviderHealth": {
       "id": "komiku",
@@ -69,67 +55,74 @@
       "protected": true,
       "manualDisabled": false
     },
-    "mirrorHealth": [
-      {
-        "provider": "Wurmz",
-        "score": 63,
-        "status": "degraded"
-      }
-    ],
+    "mirrorHealth": [],
     "freshness": {
-      "primaryChapter": "Chapter 7",
-      "latestChapter": "Chapter 7",
+      "primaryChapter": "Chapter 9",
+      "latestChapter": "Chapter 9",
       "primaryProvider": "Komiku",
       "latestProvider": "Komiku",
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.125Z",
-    "mergeProviderCount": 2,
-    "mirrorCount": 1,
+    "scrapedAt": "2026-12-05T23:41:58.526Z",
+    "mergeProviderCount": 1,
+    "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-surviving-as-villainous-younger-sister-1",
-    "title": "Surviving as the Villainous Younger Sister",
-    "image": "https://thumbnail.komiku.org/new/img/images/2026/10/27/20261027214053_d07236b7a1de08a6_55202951.webp?resize=240,150",
-    "chapter": "Chapter 28",
+    "id": "komiku-ponkotsu-skill-shika-tsukaenai-akuyaku-majo-dakedo-tame-shita-paripi-na-slime-tachi-to-tsuyoku-ikimasu-1",
+    "title": "Ponkotsu Skill Shika Tsukaenai Akuyaku Majo dakedo, Tame Shita Paripi na Slime Tachi to Tsuyoku Ikimasu!",
+    "image": "https://thumbnail.komiku.org/new/img/images/2026/11/12/20261112192345_436a21352647ae4d_81a491dc.jpg?resize=240,150",
+    "chapter": "Chapter 6",
     "genre": "Fantasi",
-    "updateTime": "37 menit lalu",
+    "updateTime": "5 jam lalu",
     "updateBucket": "Hari ini",
-    "detailUrl": "https://komiku.org/manga/surviving-as-the-villainous-younger-sister/",
+    "detailUrl": "https://komiku.org/manga/ponkotsu-skill-shika-tsukaenai-akuyaku-majo-dakedo-tame-shita-paripi-na-slime-tachi-to-tsuyoku-ikimasu/",
     "source": "Komiku",
     "sourceBadge": "K",
-    "canonicalId": "surviving-as-villainous-younger-sister",
+    "canonicalId": "ponkotsu-skill-shika-tsukaenai-akuyaku-majo-dakedo-tame-shita-paripi-na-slime-tachi-to-tsuyoku-ikimasu",
     "primaryProvider": "Komiku",
     "mirrors": [
       {
         "provider": "Wurmz",
         "source": "Wurmz",
         "sourceBadge": "W",
-        "title": "Surviving as the Villainous Younger Sister",
-        "detailUrl": "https://wurmz.net/detail/manhwa/cara-bertahan-hidup-sebagai-adiknya-sang-antagonis",
-        "image": "https://via.placeholder.com/200x300?text=Surviving%20as%20the%20Villain",
+        "title": "Ponkotsu Skill Shika Tsukaenai Akuyaku Majo dakedo, Tame Shita Paripi na Slime Tachi to Tsuyoku Ikimasu!",
+        "detailUrl": "https://wurmz.net/detail/manga/dia-adalah-penyihir-jahat-yang-hanya-bisa-menggunakan-kemampuan-kemampuan-kikuk-namun-dia-menjalani-hidup-dengan-tangguh-bersama-slime-slime-renyah-yang-telah-dijinakkannya",
+        "image": "https://via.placeholder.com/200x300?text=Ponkotsu%20Skill%20Shika%20Tsu",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      },
+      {
+        "provider": "Natsu",
+        "source": "Natsu",
+        "sourceBadge": "N",
+        "title": "Ponkotsu Skill Shika Tsukaenai Akuyaku Majo dakedo, Tame Shita Paripi na Slime Tachi to Tsuyoku Ikimasu!",
+        "detailUrl": "https://natsu.one/manga/ponkotsu-skill-shika-tsukaenai-akuyaku-majo-dakedo-tame-shita-paripi-na-slime-tachi-to-tsuyoku-ikimasu/",
+        "image": "https://via.placeholder.com/200x300?text=Ponkotsu%20Skill%20Shika%20Tsu",
         "chapter": "Chapter terbaru",
         "genre": "",
         "updateTime": "",
         "updateBucket": ""
       }
     ],
-    "duplicateCount": 1,
+    "duplicateCount": 2,
     "providers": [
       "Komiku",
-      "Wurmz"
+      "Wurmz",
+      "Natsu"
     ],
-    "latestChapter": "Chapter 28",
+    "latestChapter": "Chapter 6",
     "latestProvider": "Komiku",
-    "latestDetailUrl": "https://komiku.org/manga/surviving-as-the-villainous-younger-sister/",
-    "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/10/27/20261027214053_d07236b7a1de08a6_55202951.webp?resize=240,150",
-    "latestUpdateTime": "37 menit lalu",
+    "latestDetailUrl": "https://komiku.org/manga/ponkotsu-skill-shika-tsukaenai-akuyaku-majo-dakedo-tame-shita-paripi-na-slime-tachi-to-tsuyoku-ikimasu/",
+    "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/11/12/20261112192345_436a21352647ae4d_81a491dc.jpg?resize=240,150",
+    "latestUpdateTime": "5 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
-    "displayChapter": "Chapter 28",
+    "displayChapter": "Chapter 6",
     "displayProvider": "Komiku",
     "primaryProviderHealth": {
       "id": "komiku",
@@ -165,19 +158,24 @@
         "provider": "Wurmz",
         "score": 63,
         "status": "degraded"
+      },
+      {
+        "provider": "Natsu",
+        "score": 63,
+        "status": "degraded"
       }
     ],
     "freshness": {
-      "primaryChapter": "Chapter 28",
-      "latestChapter": "Chapter 28",
+      "primaryChapter": "Chapter 6",
+      "latestChapter": "Chapter 6",
       "primaryProvider": "Komiku",
       "latestProvider": "Komiku",
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 2,
-    "mirrorCount": 1,
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
+    "mergeProviderCount": 3,
+    "mirrorCount": 2,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
@@ -187,7 +185,7 @@
     "image": "https://thumbnail.komiku.org/new/img/images/2026/12/06/20261206002936_adc69d8cb54f6c3a_4d13900a.webp?resize=240,150",
     "chapter": "Chapter 120",
     "genre": "Romantis",
-    "updateTime": "39 menit lalu",
+    "updateTime": "6 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/anyway-it-is-a-ropan/",
     "source": "Komiku",
@@ -217,7 +215,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/anyway-it-is-a-ropan/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/12/06/20261206002936_adc69d8cb54f6c3a_4d13900a.webp?resize=240,150",
-    "latestUpdateTime": "39 menit lalu",
+    "latestUpdateTime": "6 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 120",
@@ -266,19 +264,201 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-god-of-martial-arts-3",
+    "id": "komiku-neko-to-kiss-3",
+    "title": "Neko to Kiss",
+    "image": "https://thumbnail.komiku.org/new/img/images/2026/12/06/20261206002734_251e0d814aab43ea_317ebf46.webp?resize=240,150",
+    "chapter": "Chapter 7",
+    "genre": "Romantis",
+    "updateTime": "6 jam lalu",
+    "updateBucket": "Hari ini",
+    "detailUrl": "https://komiku.org/manga/neko-to-kiss/",
+    "source": "Komiku",
+    "sourceBadge": "K",
+    "canonicalId": "neko-to-kiss",
+    "primaryProvider": "Komiku",
+    "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "Neko to Kiss",
+        "detailUrl": "https://wurmz.net/detail/manga/ciuman-dengan-kucing",
+        "image": "https://via.placeholder.com/200x300?text=Neko%20to%20Kiss",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      }
+    ],
+    "duplicateCount": 1,
+    "providers": [
+      "Komiku",
+      "Wurmz"
+    ],
+    "latestChapter": "Chapter 7",
+    "latestProvider": "Komiku",
+    "latestDetailUrl": "https://komiku.org/manga/neko-to-kiss/",
+    "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/12/06/20261206002734_251e0d814aab43ea_317ebf46.webp?resize=240,150",
+    "latestUpdateTime": "6 jam lalu",
+    "latestUpdateBucket": "Hari ini",
+    "latestIsMirror": false,
+    "displayChapter": "Chapter 7",
+    "displayProvider": "Komiku",
+    "primaryProviderHealth": {
+      "id": "komiku",
+      "name": "Komiku",
+      "success": 0,
+      "fail": 0,
+      "totalMs": 0,
+      "consecutiveFail": 0,
+      "lastOk": 0,
+      "lastError": "",
+      "lastChecked": 0,
+      "disabledUntil": 0,
+      "disabledReason": "",
+      "reasons": {},
+      "total": 0,
+      "successRate": 0.75,
+      "failureRate": 0,
+      "avgMs": 0,
+      "score": 63,
+      "status": "degraded",
+      "skip": {
+        "skip": false,
+        "reason": "protected",
+        "disabledUntil": 0,
+        "remainingMs": 0
+      },
+      "persistent": true,
+      "protected": true,
+      "manualDisabled": false
+    },
+    "mirrorHealth": [
+      {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      }
+    ],
+    "freshness": {
+      "primaryChapter": "Chapter 7",
+      "latestChapter": "Chapter 7",
+      "primaryProvider": "Komiku",
+      "latestProvider": "Komiku",
+      "latestIsMirror": false,
+      "chapterIsNewer": false
+    },
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
+    "mergeProviderCount": 2,
+    "mirrorCount": 1,
+    "hasFreshMirror": false,
+    "_mergeTotal": 60
+  },
+  {
+    "id": "komiku-surviving-as-villainous-younger-sister-4",
+    "title": "Surviving as the Villainous Younger Sister",
+    "image": "https://thumbnail.komiku.org/new/img/images/2026/10/27/20261027214053_d07236b7a1de08a6_55202951.webp?resize=240,150",
+    "chapter": "Chapter 28",
+    "genre": "Fantasi",
+    "updateTime": "7 jam lalu",
+    "updateBucket": "Hari ini",
+    "detailUrl": "https://komiku.org/manga/surviving-as-the-villainous-younger-sister/",
+    "source": "Komiku",
+    "sourceBadge": "K",
+    "canonicalId": "surviving-as-villainous-younger-sister",
+    "primaryProvider": "Komiku",
+    "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "Surviving as the Villainous Younger Sister",
+        "detailUrl": "https://wurmz.net/detail/manhwa/cara-bertahan-hidup-sebagai-adiknya-sang-antagonis",
+        "image": "https://via.placeholder.com/200x300?text=Surviving%20as%20the%20Villain",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      }
+    ],
+    "duplicateCount": 1,
+    "providers": [
+      "Komiku",
+      "Wurmz"
+    ],
+    "latestChapter": "Chapter 28",
+    "latestProvider": "Komiku",
+    "latestDetailUrl": "https://komiku.org/manga/surviving-as-the-villainous-younger-sister/",
+    "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/10/27/20261027214053_d07236b7a1de08a6_55202951.webp?resize=240,150",
+    "latestUpdateTime": "7 jam lalu",
+    "latestUpdateBucket": "Hari ini",
+    "latestIsMirror": false,
+    "displayChapter": "Chapter 28",
+    "displayProvider": "Komiku",
+    "primaryProviderHealth": {
+      "id": "komiku",
+      "name": "Komiku",
+      "success": 0,
+      "fail": 0,
+      "totalMs": 0,
+      "consecutiveFail": 0,
+      "lastOk": 0,
+      "lastError": "",
+      "lastChecked": 0,
+      "disabledUntil": 0,
+      "disabledReason": "",
+      "reasons": {},
+      "total": 0,
+      "successRate": 0.75,
+      "failureRate": 0,
+      "avgMs": 0,
+      "score": 63,
+      "status": "degraded",
+      "skip": {
+        "skip": false,
+        "reason": "protected",
+        "disabledUntil": 0,
+        "remainingMs": 0
+      },
+      "persistent": true,
+      "protected": true,
+      "manualDisabled": false
+    },
+    "mirrorHealth": [
+      {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      }
+    ],
+    "freshness": {
+      "primaryChapter": "Chapter 28",
+      "latestChapter": "Chapter 28",
+      "primaryProvider": "Komiku",
+      "latestProvider": "Komiku",
+      "latestIsMirror": false,
+      "chapterIsNewer": false
+    },
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
+    "mergeProviderCount": 2,
+    "mirrorCount": 1,
+    "hasFreshMirror": false,
+    "_mergeTotal": 60
+  },
+  {
+    "id": "komiku-god-of-martial-arts-5",
     "title": "God of Martial Arts",
     "image": "https://thumbnail.komiku.org/uploads/manga/god-of-martial-arts/manga_img_horizontal-Manhua-God-of-Martial-Arts.png?resize=240,150",
     "chapter": "Chapter 1264",
     "genre": "Isekai",
-    "updateTime": "42 menit lalu",
+    "updateTime": "7 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/god-of-martial-arts/",
     "source": "Komiku",
@@ -294,7 +474,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/god-of-martial-arts/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/god-of-martial-arts/manga_img_horizontal-Manhua-God-of-Martial-Arts.png?resize=240,150",
-    "latestUpdateTime": "42 menit lalu",
+    "latestUpdateTime": "7 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 1264",
@@ -337,19 +517,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-god-of-blackfield-4",
+    "id": "komiku-god-of-blackfield-6",
     "title": "God of Blackfield",
     "image": "https://thumbnail.komiku.org/img/upload/god_of_blackfield/img_690c4bd7bdba47.28412917.jpg?resize=240,150",
     "chapter": "Chapter 346",
     "genre": "Aksi",
-    "updateTime": "47 menit lalu",
+    "updateTime": "7 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/god-of-blackfield/",
     "source": "Komiku",
@@ -365,7 +545,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/god-of-blackfield/",
     "latestImage": "https://thumbnail.komiku.org/img/upload/god_of_blackfield/img_690c4bd7bdba47.28412917.jpg?resize=240,150",
-    "latestUpdateTime": "47 menit lalu",
+    "latestUpdateTime": "7 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 346",
@@ -408,19 +588,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-national-power-level-labyrinth-designer-5",
+    "id": "komiku-national-power-level-labyrinth-designer-7",
     "title": "National Power Level Labyrinth Designer",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/05/28/20260528181030_b03ffecaec356a11_764f8cca.webp?resize=240,150",
     "chapter": "Chapter 47",
     "genre": "Fantasi",
-    "updateTime": "57 menit lalu",
+    "updateTime": "7 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/national-power-level-labyrinth-designer/",
     "source": "Komiku",
@@ -436,7 +616,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/national-power-level-labyrinth-designer/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/05/28/20260528181030_b03ffecaec356a11_764f8cca.webp?resize=240,150",
-    "latestUpdateTime": "57 menit lalu",
+    "latestUpdateTime": "7 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 47",
@@ -479,19 +659,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-hero-killer-6",
+    "id": "komiku-hero-killer-8",
     "title": "Hero Killer",
     "image": "https://thumbnail.komiku.org/uploads/manga/hero-killer/manga_img_horizontal-Komik-Hero-Killer.png?resize=240,150",
     "chapter": "Chapter 300",
     "genre": "Fantasi",
-    "updateTime": "1 jam lalu",
+    "updateTime": "7 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/hero-killer/",
     "source": "Komiku",
@@ -507,7 +687,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/hero-killer/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/hero-killer/manga_img_horizontal-Komik-Hero-Killer.png?resize=240,150",
-    "latestUpdateTime": "1 jam lalu",
+    "latestUpdateTime": "7 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 300",
@@ -550,19 +730,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-my-disciples-are-all-big-villains-7",
+    "id": "komiku-my-disciples-are-all-big-villains-9",
     "title": "My Disciples Are All Big Villains",
     "image": "https://thumbnail.komiku.org/uploads/manga/my-disciples-are-all-big-villains/manga_img_horizontal-My-Disciples-Are-All-Big-Villains-2.png?resize=240,150",
     "chapter": "Chapter 586",
     "genre": "Aksi",
-    "updateTime": "1 jam lalu",
+    "updateTime": "7 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/my-disciples-are-all-big-villains/",
     "source": "Komiku",
@@ -578,7 +758,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/my-disciples-are-all-big-villains/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/my-disciples-are-all-big-villains/manga_img_horizontal-My-Disciples-Are-All-Big-Villains-2.png?resize=240,150",
-    "latestUpdateTime": "1 jam lalu",
+    "latestUpdateTime": "7 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 586",
@@ -621,19 +801,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-after-high-school-goddess-dumped-me-i-became-martial-arts-god-8",
+    "id": "komiku-after-high-school-goddess-dumped-me-i-became-martial-arts-god-10",
     "title": "After the High School Goddess Dumped Me I Became a Martial Arts God",
     "image": "https://thumbnail.komiku.org/img/upload/after_the_high_school_goddess_dumped_me_i_became_a_martial_arts_god/img_687e0199a97678.37986635.jpg?resize=240,150",
     "chapter": "Chapter 136",
     "genre": "Fantasi",
-    "updateTime": "1 jam lalu",
+    "updateTime": "7 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/after-the-high-school-goddess-dumped-me-i-became-a-martial-arts-god/",
     "source": "Komiku",
@@ -649,7 +829,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/after-the-high-school-goddess-dumped-me-i-became-a-martial-arts-god/",
     "latestImage": "https://thumbnail.komiku.org/img/upload/after_the_high_school_goddess_dumped_me_i_became_a_martial_arts_god/img_687e0199a97678.37986635.jpg?resize=240,150",
-    "latestUpdateTime": "1 jam lalu",
+    "latestUpdateTime": "7 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 136",
@@ -692,19 +872,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-strongest-family-has-arrived-9",
+    "id": "komiku-strongest-family-has-arrived-11",
     "title": "The Strongest Family Has Arrived!",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/12/01/20261201172114_a8b23847e3f9c3fa_6034468f.jpg?resize=240,150",
     "chapter": "Chapter 8",
     "genre": "Komedi",
-    "updateTime": "1 jam lalu",
+    "updateTime": "7 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/the-strongest-family-has-arrived/",
     "source": "Komiku",
@@ -720,7 +900,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/the-strongest-family-has-arrived/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/12/01/20261201172114_a8b23847e3f9c3fa_6034468f.jpg?resize=240,150",
-    "latestUpdateTime": "1 jam lalu",
+    "latestUpdateTime": "7 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 8",
@@ -763,19 +943,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-10",
+    "id": "komiku-osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-12",
     "title": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
     "image": "https://thumbnail.komiku.org/img/upload/osoraku_kanojo_wa_ore_no_aniki_wo_neratteru/img_683415ad059552.63518866.jpg?resize=240,150",
     "chapter": "Chapter 41",
     "genre": "Romantis",
-    "updateTime": "1 jam lalu",
+    "updateTime": "7 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru/",
     "source": "Komiku",
@@ -791,7 +971,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru/",
     "latestImage": "https://thumbnail.komiku.org/img/upload/osoraku_kanojo_wa_ore_no_aniki_wo_neratteru/img_683415ad059552.63518866.jpg?resize=240,150",
-    "latestUpdateTime": "1 jam lalu",
+    "latestUpdateTime": "7 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 41",
@@ -834,19 +1014,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-evolution-begins-with-big-tree-11",
+    "id": "komiku-evolution-begins-with-big-tree-13",
     "title": "Evolution Begins With A Big Tree",
     "image": "https://thumbnail.komiku.org/uploads/manga/evolution-begins-with-a-big-tree/manga_img_horizontal-Komik-Evolution-Begins-With-A-Big-Tree.jpg?resize=240,150",
     "chapter": "Chapter 546",
     "genre": "Fantasi",
-    "updateTime": "2 jam lalu",
+    "updateTime": "8 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/evolution-begins-with-a-big-tree/",
     "source": "Komiku",
@@ -862,7 +1042,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/evolution-begins-with-a-big-tree/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/evolution-begins-with-a-big-tree/manga_img_horizontal-Komik-Evolution-Begins-With-A-Big-Tree.jpg?resize=240,150",
-    "latestUpdateTime": "2 jam lalu",
+    "latestUpdateTime": "8 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 546",
@@ -905,35 +1085,49 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-return-of-scorned-genius-12",
+    "id": "komiku-return-of-scorned-genius-14",
     "title": "The Return of the Scorned Genius",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/10/04/20261004133320_1b6e2742555826ef_5ae8c75c.jpg?resize=240,150",
     "chapter": "Chapter 34",
     "genre": "Fantasi",
-    "updateTime": "2 jam lalu",
+    "updateTime": "8 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/the-return-of-the-scorned-genius/",
     "source": "Komiku",
     "sourceBadge": "K",
     "canonicalId": "return-of-scorned-genius",
     "primaryProvider": "Komiku",
-    "mirrors": [],
-    "duplicateCount": 0,
+    "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "The Return of the Scorned Genius",
+        "detailUrl": "https://wurmz.net/detail/manga/kembalinya-sang-jenius-yang-terhina",
+        "image": "https://via.placeholder.com/200x300?text=The%20Return%20of%20the%20Scorne",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      }
+    ],
+    "duplicateCount": 1,
     "providers": [
-      "Komiku"
+      "Komiku",
+      "Wurmz"
     ],
     "latestChapter": "Chapter 34",
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/the-return-of-the-scorned-genius/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/10/04/20261004133320_1b6e2742555826ef_5ae8c75c.jpg?resize=240,150",
-    "latestUpdateTime": "2 jam lalu",
+    "latestUpdateTime": "8 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 34",
@@ -967,7 +1161,13 @@
       "protected": true,
       "manualDisabled": false
     },
-    "mirrorHealth": [],
+    "mirrorHealth": [
+      {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      }
+    ],
     "freshness": {
       "primaryChapter": "Chapter 34",
       "latestChapter": "Chapter 34",
@@ -976,19 +1176,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 1,
-    "mirrorCount": 0,
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
+    "mergeProviderCount": 2,
+    "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-margrave-s-bastard-son-was-emperor-13",
+    "id": "komiku-margrave-s-bastard-son-was-emperor-15",
     "title": "Margrave's Bastard Son was The Emperor",
     "image": "https://thumbnail.komiku.org/uploads/manga/margraves-bastard-son-was-the-emperor/manga_img_horizontal-A1-Margraves-Bastard-Son-was-The-Emperor.jpg?resize=240,150",
     "chapter": "Chapter 137",
     "genre": "Fantasi",
-    "updateTime": "2 jam lalu",
+    "updateTime": "8 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/margraves-bastard-son-was-the-emperor/",
     "source": "Komiku",
@@ -1018,7 +1218,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/margraves-bastard-son-was-the-emperor/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/margraves-bastard-son-was-the-emperor/manga_img_horizontal-A1-Margraves-Bastard-Son-was-The-Emperor.jpg?resize=240,150",
-    "latestUpdateTime": "2 jam lalu",
+    "latestUpdateTime": "8 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 137",
@@ -1067,19 +1267,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-ode-of-brave-14",
+    "id": "komiku-ode-of-brave-16",
     "title": "Ode Of The Brave",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/09/19/20260919221449_95ea686fbfa9d294_ee5d1bc1.jpg?resize=240,150",
     "chapter": "Chapter 19",
     "genre": "Fantasi",
-    "updateTime": "2 jam lalu",
+    "updateTime": "8 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/ode-of-the-brave/",
     "source": "Komiku",
@@ -1087,6 +1287,18 @@
     "canonicalId": "ode-of-brave",
     "primaryProvider": "Komiku",
     "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "Ode of the Brave",
+        "detailUrl": "https://wurmz.net/detail/manhwa/nyanyian-sang-pahlawan",
+        "image": "https://via.placeholder.com/200x300?text=Ode%20of%20the%20Brave",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      },
       {
         "provider": "Natsu",
         "source": "Natsu",
@@ -1100,16 +1312,17 @@
         "updateBucket": ""
       }
     ],
-    "duplicateCount": 1,
+    "duplicateCount": 2,
     "providers": [
       "Komiku",
+      "Wurmz",
       "Natsu"
     ],
     "latestChapter": "Chapter 19",
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/ode-of-the-brave/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/09/19/20260919221449_95ea686fbfa9d294_ee5d1bc1.jpg?resize=240,150",
-    "latestUpdateTime": "2 jam lalu",
+    "latestUpdateTime": "8 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 19",
@@ -1145,6 +1358,11 @@
     },
     "mirrorHealth": [
       {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      },
+      {
         "provider": "Natsu",
         "score": 63,
         "status": "degraded"
@@ -1158,49 +1376,35 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 2,
-    "mirrorCount": 1,
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
+    "mergeProviderCount": 3,
+    "mirrorCount": 2,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-do-your-best-and-regret-15",
+    "id": "komiku-do-your-best-and-regret-17",
     "title": "Do Your Best And Regret",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101180954_a7626f84e51f5178_fcdc3fcb.webp?resize=240,150",
     "chapter": "Chapter 52",
     "genre": "Romantis",
-    "updateTime": "2 jam lalu",
+    "updateTime": "8 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/do-your-best-and-regret/",
     "source": "Komiku",
     "sourceBadge": "K",
     "canonicalId": "do-your-best-and-regret",
     "primaryProvider": "Komiku",
-    "mirrors": [
-      {
-        "provider": "Wurmz",
-        "source": "Wurmz",
-        "sourceBadge": "W",
-        "title": "Do Your Best And Regret",
-        "detailUrl": "https://wurmz.net/detail/manhwa/lakukan-yang-terbaik-dan-menyesal",
-        "image": "https://via.placeholder.com/200x300?text=Do%20Your%20Best%20And%20Regret",
-        "chapter": "Chapter terbaru",
-        "genre": "",
-        "updateTime": "",
-        "updateBucket": ""
-      }
-    ],
-    "duplicateCount": 1,
+    "mirrors": [],
+    "duplicateCount": 0,
     "providers": [
-      "Komiku",
-      "Wurmz"
+      "Komiku"
     ],
     "latestChapter": "Chapter 52",
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/do-your-best-and-regret/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101180954_a7626f84e51f5178_fcdc3fcb.webp?resize=240,150",
-    "latestUpdateTime": "2 jam lalu",
+    "latestUpdateTime": "8 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 52",
@@ -1234,13 +1438,7 @@
       "protected": true,
       "manualDisabled": false
     },
-    "mirrorHealth": [
-      {
-        "provider": "Wurmz",
-        "score": 63,
-        "status": "degraded"
-      }
-    ],
+    "mirrorHealth": [],
     "freshness": {
       "primaryChapter": "Chapter 52",
       "latestChapter": "Chapter 52",
@@ -1249,19 +1447,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 2,
-    "mirrorCount": 1,
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
+    "mergeProviderCount": 1,
+    "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-reincarnator-s-stream-16",
+    "id": "komiku-reincarnator-s-stream-18",
     "title": "Reincarnator's Stream",
     "image": "https://thumbnail.komiku.org/img/upload/reincarnator___s_stream/img_693691b5529196.85928784.jpg?resize=240,150",
     "chapter": "Chapter 76",
     "genre": "Fantasi",
-    "updateTime": "2 jam lalu",
+    "updateTime": "8 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/reincarnators-stream/",
     "source": "Komiku",
@@ -1304,7 +1502,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/reincarnators-stream/",
     "latestImage": "https://thumbnail.komiku.org/img/upload/reincarnator___s_stream/img_693691b5529196.85928784.jpg?resize=240,150",
-    "latestUpdateTime": "2 jam lalu",
+    "latestUpdateTime": "8 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 76",
@@ -1358,19 +1556,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.527Z",
     "mergeProviderCount": 3,
     "mirrorCount": 2,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-end-has-come-17",
+    "id": "komiku-end-has-come-19",
     "title": "The End Has Come",
     "image": "https://thumbnail.komiku.org/img/upload/the_end_has_come/img_68333c57376b95.73850808.png?resize=240,150",
     "chapter": "Chapter 91",
     "genre": "Aksi",
-    "updateTime": "2 jam lalu",
+    "updateTime": "8 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/the-end-has-come/",
     "source": "Komiku",
@@ -1378,6 +1576,18 @@
     "canonicalId": "end-has-come",
     "primaryProvider": "Komiku",
     "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "The End Has Come",
+        "detailUrl": "https://wurmz.net/detail/manhwa/kiamat-telah-tiba",
+        "image": "https://via.placeholder.com/200x300?text=The%20End%20Has%20Come",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      },
       {
         "provider": "Natsu",
         "source": "Natsu",
@@ -1391,16 +1601,17 @@
         "updateBucket": ""
       }
     ],
-    "duplicateCount": 1,
+    "duplicateCount": 2,
     "providers": [
       "Komiku",
+      "Wurmz",
       "Natsu"
     ],
     "latestChapter": "Chapter 91",
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/the-end-has-come/",
     "latestImage": "https://thumbnail.komiku.org/img/upload/the_end_has_come/img_68333c57376b95.73850808.png?resize=240,150",
-    "latestUpdateTime": "2 jam lalu",
+    "latestUpdateTime": "8 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 91",
@@ -1436,6 +1647,11 @@
     },
     "mirrorHealth": [
       {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      },
+      {
         "provider": "Natsu",
         "score": 63,
         "status": "degraded"
@@ -1449,19 +1665,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 2,
-    "mirrorCount": 1,
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
+    "mergeProviderCount": 3,
+    "mirrorCount": 2,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-demon-god-18",
+    "id": "komiku-demon-god-20",
     "title": "The Demon God",
     "image": "https://thumbnail.komiku.org/img/upload/the_demon_god/img_698196a9e18358.55523562.jpg?resize=240,150",
     "chapter": "Chapter 60",
     "genre": "Martial Arts",
-    "updateTime": "2 jam lalu",
+    "updateTime": "8 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/the-demon-god/",
     "source": "Komiku",
@@ -1491,7 +1707,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/the-demon-god/",
     "latestImage": "https://thumbnail.komiku.org/img/upload/the_demon_god/img_698196a9e18358.55523562.jpg?resize=240,150",
-    "latestUpdateTime": "2 jam lalu",
+    "latestUpdateTime": "8 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 60",
@@ -1540,19 +1756,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-legendary-hero-is-academy-honors-student-19",
+    "id": "komiku-legendary-hero-is-academy-honors-student-21",
     "title": "The Legendary Hero Is An Academy Honors Student",
     "image": "https://thumbnail.komiku.org/img/upload/the_legendary_hero_is_an_academy/img_682d9d393cbc40.27982911.png?resize=240,150",
     "chapter": "Chapter 116",
     "genre": "Fantasi",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/the-legendary-hero-is-an-academy-honors-student/",
     "source": "Komiku",
@@ -1560,6 +1776,18 @@
     "canonicalId": "legendary-hero-is-academy-honors-student",
     "primaryProvider": "Komiku",
     "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "The Legendary Hero Is An Academy Honors Student",
+        "detailUrl": "https://wurmz.net/detail/manhwa/pahlawan-legendaris-adalah-siswa-kehormatan-akademi",
+        "image": "https://via.placeholder.com/200x300?text=The%20Legendary%20Hero%20Is%20An",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      },
       {
         "provider": "Natsu",
         "source": "Natsu",
@@ -1573,16 +1801,17 @@
         "updateBucket": ""
       }
     ],
-    "duplicateCount": 1,
+    "duplicateCount": 2,
     "providers": [
       "Komiku",
+      "Wurmz",
       "Natsu"
     ],
     "latestChapter": "Chapter 116",
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/the-legendary-hero-is-an-academy-honors-student/",
     "latestImage": "https://thumbnail.komiku.org/img/upload/the_legendary_hero_is_an_academy/img_682d9d393cbc40.27982911.png?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 116",
@@ -1618,6 +1847,11 @@
     },
     "mirrorHealth": [
       {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      },
+      {
         "provider": "Natsu",
         "score": 63,
         "status": "degraded"
@@ -1631,19 +1865,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 2,
-    "mirrorCount": 1,
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
+    "mergeProviderCount": 3,
+    "mirrorCount": 2,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-damn-reincarnation-2-20",
+    "id": "komiku-damn-reincarnation-2-22",
     "title": "Damn Reincarnation 2",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/11/16/20261116234828_9f95b148fdf21b04_0502dd7e.jpg?resize=240,150",
     "chapter": "Chapter 22",
     "genre": "Fantasi",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/damn-reincarnation-2/",
     "source": "Komiku",
@@ -1651,6 +1885,18 @@
     "canonicalId": "damn-reincarnation-2",
     "primaryProvider": "Komiku",
     "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "Damn Reincarnation 2",
+        "detailUrl": "https://wurmz.net/detail/manhwa/reinkarnasi-sialan-2",
+        "image": "https://via.placeholder.com/200x300?text=Damn%20Reincarnation%202",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      },
       {
         "provider": "Natsu",
         "source": "Natsu",
@@ -1664,16 +1910,17 @@
         "updateBucket": ""
       }
     ],
-    "duplicateCount": 1,
+    "duplicateCount": 2,
     "providers": [
       "Komiku",
+      "Wurmz",
       "Natsu"
     ],
     "latestChapter": "Chapter 22",
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/damn-reincarnation-2/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/11/16/20261116234828_9f95b148fdf21b04_0502dd7e.jpg?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 22",
@@ -1709,6 +1956,11 @@
     },
     "mirrorHealth": [
       {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      },
+      {
         "provider": "Natsu",
         "score": 63,
         "status": "degraded"
@@ -1722,19 +1974,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 2,
-    "mirrorCount": 1,
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
+    "mergeProviderCount": 3,
+    "mirrorCount": 2,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-great-heavenly-demon-sovereign-21",
+    "id": "komiku-great-heavenly-demon-sovereign-23",
     "title": "The Great Heavenly Demon Sovereign",
     "image": "https://thumbnail.komiku.org/img/upload/the_great_heavenly_demon_sovereign/img_68d82ce6782f51.71154888.png?resize=240,150",
     "chapter": "Chapter 76",
     "genre": "Martial Arts",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/the-great-heavenly-demon-sovereign/",
     "source": "Komiku",
@@ -1777,7 +2029,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/the-great-heavenly-demon-sovereign/",
     "latestImage": "https://thumbnail.komiku.org/img/upload/the_great_heavenly_demon_sovereign/img_68d82ce6782f51.71154888.png?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 76",
@@ -1831,35 +2083,49 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 3,
     "mirrorCount": 2,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-honey-trap-sharehouse-22",
+    "id": "komiku-honey-trap-sharehouse-24",
     "title": "Honey Trap Sharehouse",
     "image": "https://thumbnail.komiku.org/uploads/manga/honey-trap-sharehouse/manga_img_horizontal-Honey-Trap-Sharehouse-2.png?resize=240,150",
     "chapter": "Chapter 16",
     "genre": "Aksi",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/honey-trap-sharehouse/",
     "source": "Komiku",
     "sourceBadge": "K",
     "canonicalId": "honey-trap-sharehouse",
     "primaryProvider": "Komiku",
-    "mirrors": [],
-    "duplicateCount": 0,
+    "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "Honey Trap Sharehouse",
+        "detailUrl": "https://wurmz.net/detail/manga/rumah-berbagi-perangkap-madu",
+        "image": "https://via.placeholder.com/200x300?text=Honey%20Trap%20Sharehouse",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      }
+    ],
+    "duplicateCount": 1,
     "providers": [
-      "Komiku"
+      "Komiku",
+      "Wurmz"
     ],
     "latestChapter": "Chapter 16",
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/honey-trap-sharehouse/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/honey-trap-sharehouse/manga_img_horizontal-Honey-Trap-Sharehouse-2.png?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 16",
@@ -1893,7 +2159,13 @@
       "protected": true,
       "manualDisabled": false
     },
-    "mirrorHealth": [],
+    "mirrorHealth": [
+      {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      }
+    ],
     "freshness": {
       "primaryChapter": "Chapter 16",
       "latestChapter": "Chapter 16",
@@ -1902,19 +2174,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 1,
-    "mirrorCount": 0,
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
+    "mergeProviderCount": 2,
+    "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-magic-academy-s-genius-blinker-23",
+    "id": "komiku-magic-academy-s-genius-blinker-25",
     "title": "Magic Academy's Genius Blinker",
     "image": "https://thumbnail.komiku.org/uploads/manga/magic-academys-genius-blinker/manga_img_horizontal-A1-Magic-Academys-Genius-Blinker.jpg?resize=240,150",
     "chapter": "Chapter 105",
     "genre": "Fantasi",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/magic-academys-genius-blinker/",
     "source": "Komiku",
@@ -1944,7 +2216,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/magic-academys-genius-blinker/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/magic-academys-genius-blinker/manga_img_horizontal-A1-Magic-Academys-Genius-Blinker.jpg?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 105",
@@ -1993,19 +2265,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-strange-but-effective-villainess-life-24",
+    "id": "komiku-strange-but-effective-villainess-life-26",
     "title": "A Strange But Effective Villainess Life",
     "image": "https://thumbnail.komiku.org/img/upload/a_strange_but_effective_villainess_life/img_682d64a69b1518.78295471.jpg?resize=240,150",
     "chapter": "Chapter 71",
     "genre": "Fantasi",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/a-strange-but-effective-villainess-life/",
     "source": "Komiku",
@@ -2013,6 +2285,18 @@
     "canonicalId": "strange-but-effective-villainess-life",
     "primaryProvider": "Komiku",
     "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "The Strange But Effective Villainess Life",
+        "detailUrl": "https://wurmz.net/detail/manhwa/kehidupan-penjahat-yang-aneh-tapi-efektif",
+        "image": "https://via.placeholder.com/200x300?text=The%20Strange%20But%20Effectiv",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      },
       {
         "provider": "Natsu",
         "source": "Natsu",
@@ -2026,16 +2310,17 @@
         "updateBucket": ""
       }
     ],
-    "duplicateCount": 1,
+    "duplicateCount": 2,
     "providers": [
       "Komiku",
+      "Wurmz",
       "Natsu"
     ],
     "latestChapter": "Chapter 71",
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/a-strange-but-effective-villainess-life/",
     "latestImage": "https://thumbnail.komiku.org/img/upload/a_strange_but_effective_villainess_life/img_682d64a69b1518.78295471.jpg?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 71",
@@ -2071,6 +2356,11 @@
     },
     "mirrorHealth": [
       {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      },
+      {
         "provider": "Natsu",
         "score": 63,
         "status": "degraded"
@@ -2084,19 +2374,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 2,
-    "mirrorCount": 1,
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
+    "mergeProviderCount": 3,
+    "mirrorCount": 2,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-cataclysm-hunter-i-have-exp-system-25",
+    "id": "komiku-cataclysm-hunter-i-have-exp-system-27",
     "title": "Cataclysm Hunter: I Have an EXP System",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/05/22/20260522120326_5ead0498b4eab94e_f383ae6e.webp?resize=240,150",
     "chapter": "Chapter 31",
     "genre": "Aksi",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/cataclysm-hunter-i-have-an-exp-system/",
     "source": "Komiku",
@@ -2104,6 +2394,18 @@
     "canonicalId": "cataclysm-hunter-i-have-exp-system",
     "primaryProvider": "Komiku",
     "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "Cataclysm Hunter: I Have an EXP System",
+        "detailUrl": "https://wurmz.net/detail/manhua/pemburu-bencana-saya-memiliki-sistem-exp",
+        "image": "https://via.placeholder.com/200x300?text=Cataclysm%20Hunter%3A%20I%20Have",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      },
       {
         "provider": "Natsu",
         "source": "Natsu",
@@ -2117,16 +2419,17 @@
         "updateBucket": ""
       }
     ],
-    "duplicateCount": 1,
+    "duplicateCount": 2,
     "providers": [
       "Komiku",
+      "Wurmz",
       "Natsu"
     ],
     "latestChapter": "Chapter 31",
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/cataclysm-hunter-i-have-an-exp-system/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/05/22/20260522120326_5ead0498b4eab94e_f383ae6e.webp?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 31",
@@ -2162,6 +2465,11 @@
     },
     "mirrorHealth": [
       {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      },
+      {
         "provider": "Natsu",
         "score": 63,
         "status": "degraded"
@@ -2175,19 +2483,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 2,
-    "mirrorCount": 1,
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
+    "mergeProviderCount": 3,
+    "mirrorCount": 2,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-owari-no-seraph-26",
+    "id": "komiku-owari-no-seraph-28",
     "title": "Owari no Seraph",
     "image": "https://thumbnail.komiku.org/uploads/manga/owari-no-seraph/manga_img_horizontal-Manga-Owari-no-Seraph.jpg?resize=240,150",
     "chapter": "Chapter 158",
     "genre": "Aksi",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/owari-no-seraph/",
     "source": "Komiku",
@@ -2217,7 +2525,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/owari-no-seraph/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/owari-no-seraph/manga_img_horizontal-Manga-Owari-no-Seraph.jpg?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 158",
@@ -2266,19 +2574,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-isekai-tensei-slum-machi-kara-no-nariagari-saishuya-ryou-wo-shite-gohan-tabete-slow-life-surun-da-27",
+    "id": "komiku-isekai-tensei-slum-machi-kara-no-nariagari-saishuya-ryou-wo-shite-gohan-tabete-slow-life-surun-da-29",
     "title": "Isekai Tensei Slum Machi kara no Nariagari – Saishuya Ryou wo shite Gohan Tabete Slow Life surun da",
     "image": "https://thumbnail.komiku.org/img/upload/isekai_tensei_slum_machi_kara_no_nariagari/img_684bcf2f218049.64729913.jpg?resize=240,150",
     "chapter": "Chapter 12",
     "genre": "Fantasi",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/isekai-tensei-slum-machi-kara-no-nariagari-saishuya-ryou-wo-shite-gohan-tabete-slow-life-surun-da/",
     "source": "Komiku",
@@ -2294,7 +2602,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/isekai-tensei-slum-machi-kara-no-nariagari-saishuya-ryou-wo-shite-gohan-tabete-slow-life-surun-da/",
     "latestImage": "https://thumbnail.komiku.org/img/upload/isekai_tensei_slum_machi_kara_no_nariagari/img_684bcf2f218049.64729913.jpg?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 12",
@@ -2337,19 +2645,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-kareinaru-akujo-ni-naritai-wa-aisare-tensei-shoujo-wa-tanoshii-nidome-no-jinsei-o-okurimasu-28",
+    "id": "komiku-kareinaru-akujo-ni-naritai-wa-aisare-tensei-shoujo-wa-tanoshii-nidome-no-jinsei-o-okurimasu-30",
     "title": "Kareinaru Akujo ni Naritai wa!: Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu",
     "image": "https://thumbnail.komiku.org/img/upload/kareinaru_akujo_ni_naritai_wa/img_698ed92ab39775.81576926.jpg?resize=240,150",
     "chapter": "Chapter 8.6",
     "genre": "Drama",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/kareinaru-akujo-ni-naritai-wa-aisare-tensei-shoujo-wa-tanoshii-nidome-no-jinsei-o-okurimasu/",
     "source": "Komiku",
@@ -2379,7 +2687,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/kareinaru-akujo-ni-naritai-wa-aisare-tensei-shoujo-wa-tanoshii-nidome-no-jinsei-o-okurimasu/",
     "latestImage": "https://thumbnail.komiku.org/img/upload/kareinaru_akujo_ni_naritai_wa/img_698ed92ab39775.81576926.jpg?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 8.6",
@@ -2428,35 +2736,49 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-swordmaster-s-youngest-son-29",
+    "id": "komiku-swordmaster-s-youngest-son-31",
     "title": "Swordmaster's Youngest Son",
     "image": "https://thumbnail.komiku.org/uploads/manga/swordmasters-youngest-son/manga_img_horizontal-Komik-Swordmasters-Youngest-Son.png?resize=240,150",
     "chapter": "Chapter 224",
     "genre": "Fantasi",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/swordmasters-youngest-son/",
     "source": "Komiku",
     "sourceBadge": "K",
     "canonicalId": "swordmaster-s-youngest-son",
     "primaryProvider": "Komiku",
-    "mirrors": [],
-    "duplicateCount": 0,
+    "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "Swordmaster's Youngest Son",
+        "detailUrl": "https://wurmz.net/detail/manhwa/putra-bungsu-swordmaster-xv1",
+        "image": "https://via.placeholder.com/200x300?text=Swordmaster's%20Youngest%20S",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      }
+    ],
+    "duplicateCount": 1,
     "providers": [
-      "Komiku"
+      "Komiku",
+      "Wurmz"
     ],
     "latestChapter": "Chapter 224",
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/swordmasters-youngest-son/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/swordmasters-youngest-son/manga_img_horizontal-Komik-Swordmasters-Youngest-Son.png?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 224",
@@ -2490,7 +2812,13 @@
       "protected": true,
       "manualDisabled": false
     },
-    "mirrorHealth": [],
+    "mirrorHealth": [
+      {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      }
+    ],
     "freshness": {
       "primaryChapter": "Chapter 224",
       "latestChapter": "Chapter 224",
@@ -2499,35 +2827,49 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 1,
-    "mirrorCount": 0,
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
+    "mergeProviderCount": 2,
+    "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-suima-chan-wa-nekashitsuketai-30",
+    "id": "komiku-suima-chan-wa-nekashitsuketai-32",
     "title": "Suima-chan wa Nekashitsuketai",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/07/17/20260717033819_6e8e119cdae7141e_39b98c4d.webp?resize=240,150",
     "chapter": "Chapter 3",
     "genre": "Komedi",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/suima-chan-wa-nekashitsuketai/",
     "source": "Komiku",
     "sourceBadge": "K",
     "canonicalId": "suima-chan-wa-nekashitsuketai",
     "primaryProvider": "Komiku",
-    "mirrors": [],
-    "duplicateCount": 0,
+    "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "Suima-chan wa Nekashitsuketai",
+        "detailUrl": "https://wurmz.net/detail/manga/sleepiness-chan-ingin-membuatmu-tertidur",
+        "image": "https://via.placeholder.com/200x300?text=Suima-chan%20wa%20Nekashitsu",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      }
+    ],
+    "duplicateCount": 1,
     "providers": [
-      "Komiku"
+      "Komiku",
+      "Wurmz"
     ],
     "latestChapter": "Chapter 3",
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/suima-chan-wa-nekashitsuketai/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/07/17/20260717033819_6e8e119cdae7141e_39b98c4d.webp?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 3",
@@ -2561,7 +2903,13 @@
       "protected": true,
       "manualDisabled": false
     },
-    "mirrorHealth": [],
+    "mirrorHealth": [
+      {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      }
+    ],
     "freshness": {
       "primaryChapter": "Chapter 3",
       "latestChapter": "Chapter 3",
@@ -2570,19 +2918,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
-    "mergeProviderCount": 1,
-    "mirrorCount": 0,
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
+    "mergeProviderCount": 2,
+    "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-slime-saint-31",
+    "id": "komiku-slime-saint-33",
     "title": "Slime Saint",
     "image": "https://thumbnail.komiku.org/uploads/manga/slime-saint/manga_img_horizontal-Back-Slime-Saint.jpg?resize=240,150",
     "chapter": "Chapter 69",
     "genre": "Fantasi",
-    "updateTime": "3 jam lalu",
+    "updateTime": "9 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/slime-saint/",
     "source": "Komiku",
@@ -2598,7 +2946,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/slime-saint/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/slime-saint/manga_img_horizontal-Back-Slime-Saint.jpg?resize=240,150",
-    "latestUpdateTime": "3 jam lalu",
+    "latestUpdateTime": "9 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 69",
@@ -2641,19 +2989,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.126Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-global-game-i-can-amplify-everything-by-hundred-times-32",
+    "id": "komiku-global-game-i-can-amplify-everything-by-hundred-times-34",
     "title": "Global Game: I Can Amplify Everything by a Hundred Times",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/08/24/20260824233228_af1bc291a7468449_3d6298a9.jpg?resize=240,150",
     "chapter": "Chapter 20",
     "genre": "Isekai",
-    "updateTime": "4 jam lalu",
+    "updateTime": "10 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/global-game-i-can-amplify-everything-by-a-hundred-times/",
     "source": "Komiku",
@@ -2669,7 +3017,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/global-game-i-can-amplify-everything-by-a-hundred-times/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/08/24/20260824233228_af1bc291a7468449_3d6298a9.jpg?resize=240,150",
-    "latestUpdateTime": "4 jam lalu",
+    "latestUpdateTime": "10 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 20",
@@ -2712,19 +3060,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-necromancer-i-alone-am-catoplasm-33",
+    "id": "komiku-necromancer-i-alone-am-catoplasm-35",
     "title": "Necromancer: I Alone Am the Catoplasm",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/07/07/20260707152640_de58999a3575e97b_91ec85d8.webp?resize=240,150",
     "chapter": "Chapter 14",
     "genre": "Fantasi",
-    "updateTime": "4 jam lalu",
+    "updateTime": "10 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/necromancer-i-alone-am-the-catoplasm/",
     "source": "Komiku",
@@ -2740,7 +3088,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/necromancer-i-alone-am-the-catoplasm/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/07/07/20260707152640_de58999a3575e97b_91ec85d8.webp?resize=240,150",
-    "latestUpdateTime": "4 jam lalu",
+    "latestUpdateTime": "10 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 14",
@@ -2783,19 +3131,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-heavenly-demon-s-otherworld-livestream-34",
+    "id": "komiku-heavenly-demon-s-otherworld-livestream-36",
     "title": "The Heavenly Demon's Otherworld Livestream",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/06/29/20260629161651_039927bc36cdac8e_d213cf95.webp?resize=240,150",
     "chapter": "Chapter 30",
     "genre": "Isekai",
-    "updateTime": "4 jam lalu",
+    "updateTime": "10 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/the-heavenly-demons-otherworld-livestream/",
     "source": "Komiku",
@@ -2811,7 +3159,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/the-heavenly-demons-otherworld-livestream/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/06/29/20260629161651_039927bc36cdac8e_d213cf95.webp?resize=240,150",
-    "latestUpdateTime": "4 jam lalu",
+    "latestUpdateTime": "10 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 30",
@@ -2854,19 +3202,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-my-academic-system-is-making-me-date-35",
+    "id": "komiku-my-academic-system-is-making-me-date-37",
     "title": "My Academic System Is Making Me Date?!",
     "image": "https://thumbnail.komiku.org/new/img/images/2026/05/25/20260525231939_fa580fd70384ec9f_fc4bf1dd.webp?resize=240,150",
     "chapter": "Chapter 42",
     "genre": "Romantis",
-    "updateTime": "4 jam lalu",
+    "updateTime": "10 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/my-academic-system-is-making-me-date/",
     "source": "Komiku",
@@ -2882,7 +3230,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/my-academic-system-is-making-me-date/",
     "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/05/25/20260525231939_fa580fd70384ec9f_fc4bf1dd.webp?resize=240,150",
-    "latestUpdateTime": "4 jam lalu",
+    "latestUpdateTime": "10 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 42",
@@ -2925,19 +3273,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-long-way-of-warrior-36",
+    "id": "komiku-long-way-of-warrior-38",
     "title": "The Long Way of the Warrior",
     "image": "https://thumbnail.komiku.org/uploads/manga/the-long-way-of-the-warrior/manga_img_horizontal-Komik-The-Long-Way-of-the-Warrior.jpg?resize=240,150",
     "chapter": "Chapter 141",
     "genre": "Aksi",
-    "updateTime": "4 jam lalu",
+    "updateTime": "10 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/the-long-way-of-the-warrior/",
     "source": "Komiku",
@@ -2953,7 +3301,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/the-long-way-of-the-warrior/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/the-long-way-of-the-warrior/manga_img_horizontal-Komik-The-Long-Way-of-the-Warrior.jpg?resize=240,150",
-    "latestUpdateTime": "4 jam lalu",
+    "latestUpdateTime": "10 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 141",
@@ -2996,19 +3344,19 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "komiku-kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-ri-no-kanojo-37",
+    "id": "komiku-kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-ri-no-kanojo-39",
     "title": "Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-ri no Kanojo",
     "image": "https://thumbnail.komiku.org/uploads/manga/kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-ri-no-kanojo/manga_img_horizontal-Komik-Kimi-no-Koto-ga-Dai-Dai-Dai-Dai-Daisuki-na-100-ri-no-Kanojo.png?resize=240,150",
     "chapter": "Chapter 158",
     "genre": "Romantis",
-    "updateTime": "4 jam lalu",
+    "updateTime": "10 jam lalu",
     "updateBucket": "Hari ini",
     "detailUrl": "https://komiku.org/manga/kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-ri-no-kanojo/",
     "source": "Komiku",
@@ -3024,7 +3372,7 @@
     "latestProvider": "Komiku",
     "latestDetailUrl": "https://komiku.org/manga/kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-ri-no-kanojo/",
     "latestImage": "https://thumbnail.komiku.org/uploads/manga/kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-ri-no-kanojo/manga_img_horizontal-Komik-Kimi-no-Koto-ga-Dai-Dai-Dai-Dai-Daisuki-na-100-ri-no-Kanojo.png?resize=240,150",
-    "latestUpdateTime": "4 jam lalu",
+    "latestUpdateTime": "10 jam lalu",
     "latestUpdateBucket": "Hari ini",
     "latestIsMirror": false,
     "displayChapter": "Chapter 158",
@@ -3067,149 +3415,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
-    "mergeProviderCount": 1,
-    "mirrorCount": 0,
-    "hasFreshMirror": false,
-    "_mergeTotal": 60
-  },
-  {
-    "id": "komiku-reiwa-no-dara-san-38",
-    "title": "Reiwa no Dara-san",
-    "image": "https://thumbnail.komiku.org/new/img/images/2026/04/03/20260403053128_198e332664c2c808_550fc53b.jpg?resize=240,150",
-    "chapter": "Chapter 52",
-    "genre": "Komedi",
-    "updateTime": "4 jam lalu",
-    "updateBucket": "Hari ini",
-    "detailUrl": "https://komiku.org/manga/reiwa-no-dara-san/",
-    "source": "Komiku",
-    "sourceBadge": "K",
-    "canonicalId": "reiwa-no-dara-san",
-    "primaryProvider": "Komiku",
-    "mirrors": [],
-    "duplicateCount": 0,
-    "providers": [
-      "Komiku"
-    ],
-    "latestChapter": "Chapter 52",
-    "latestProvider": "Komiku",
-    "latestDetailUrl": "https://komiku.org/manga/reiwa-no-dara-san/",
-    "latestImage": "https://thumbnail.komiku.org/new/img/images/2026/04/03/20260403053128_198e332664c2c808_550fc53b.jpg?resize=240,150",
-    "latestUpdateTime": "4 jam lalu",
-    "latestUpdateBucket": "Hari ini",
-    "latestIsMirror": false,
-    "displayChapter": "Chapter 52",
-    "displayProvider": "Komiku",
-    "primaryProviderHealth": {
-      "id": "komiku",
-      "name": "Komiku",
-      "success": 0,
-      "fail": 0,
-      "totalMs": 0,
-      "consecutiveFail": 0,
-      "lastOk": 0,
-      "lastError": "",
-      "lastChecked": 0,
-      "disabledUntil": 0,
-      "disabledReason": "",
-      "reasons": {},
-      "total": 0,
-      "successRate": 0.75,
-      "failureRate": 0,
-      "avgMs": 0,
-      "score": 63,
-      "status": "degraded",
-      "skip": {
-        "skip": false,
-        "reason": "protected",
-        "disabledUntil": 0,
-        "remainingMs": 0
-      },
-      "persistent": true,
-      "protected": true,
-      "manualDisabled": false
-    },
-    "mirrorHealth": [],
-    "freshness": {
-      "primaryChapter": "Chapter 52",
-      "latestChapter": "Chapter 52",
-      "primaryProvider": "Komiku",
-      "latestProvider": "Komiku",
-      "latestIsMirror": false,
-      "chapterIsNewer": false
-    },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
-    "mergeProviderCount": 1,
-    "mirrorCount": 0,
-    "hasFreshMirror": false,
-    "_mergeTotal": 60
-  },
-  {
-    "id": "komiku-surviving-as-pd-idol-39",
-    "title": "Surviving as a PD Idol",
-    "image": "https://thumbnail.komiku.org/img/upload/surviving_as_a_pd_idol/img_682d593a4e4012.68560586.jpg?resize=240,150",
-    "chapter": "Chapter 70",
-    "genre": "Drama",
-    "updateTime": "4 jam lalu",
-    "updateBucket": "Hari ini",
-    "detailUrl": "https://komiku.org/manga/surviving-as-a-pd-idol/",
-    "source": "Komiku",
-    "sourceBadge": "K",
-    "canonicalId": "surviving-as-pd-idol",
-    "primaryProvider": "Komiku",
-    "mirrors": [],
-    "duplicateCount": 0,
-    "providers": [
-      "Komiku"
-    ],
-    "latestChapter": "Chapter 70",
-    "latestProvider": "Komiku",
-    "latestDetailUrl": "https://komiku.org/manga/surviving-as-a-pd-idol/",
-    "latestImage": "https://thumbnail.komiku.org/img/upload/surviving_as_a_pd_idol/img_682d593a4e4012.68560586.jpg?resize=240,150",
-    "latestUpdateTime": "4 jam lalu",
-    "latestUpdateBucket": "Hari ini",
-    "latestIsMirror": false,
-    "displayChapter": "Chapter 70",
-    "displayProvider": "Komiku",
-    "primaryProviderHealth": {
-      "id": "komiku",
-      "name": "Komiku",
-      "success": 0,
-      "fail": 0,
-      "totalMs": 0,
-      "consecutiveFail": 0,
-      "lastOk": 0,
-      "lastError": "",
-      "lastChecked": 0,
-      "disabledUntil": 0,
-      "disabledReason": "",
-      "reasons": {},
-      "total": 0,
-      "successRate": 0.75,
-      "failureRate": 0,
-      "avgMs": 0,
-      "score": 63,
-      "status": "degraded",
-      "skip": {
-        "skip": false,
-        "reason": "protected",
-        "disabledUntil": 0,
-        "remainingMs": 0
-      },
-      "persistent": true,
-      "protected": true,
-      "manualDisabled": false
-    },
-    "mirrorHealth": [],
-    "freshness": {
-      "primaryChapter": "Chapter 70",
-      "latestChapter": "Chapter 70",
-      "primaryProvider": "Komiku",
-      "latestProvider": "Komiku",
-      "latestIsMirror": false,
-      "chapterIsNewer": false
-    },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3280,7 +3486,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3351,7 +3557,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3422,7 +3628,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3493,7 +3699,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3564,7 +3770,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3635,7 +3841,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3706,7 +3912,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3777,7 +3983,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3848,7 +4054,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3919,7 +4125,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3990,7 +4196,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4061,7 +4267,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.528Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4132,7 +4338,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.529Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4203,7 +4409,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.529Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4274,7 +4480,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.529Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4345,7 +4551,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.529Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4416,7 +4622,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.529Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4487,7 +4693,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.529Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4558,7 +4764,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.529Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4629,7 +4835,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-05T17:39:54.127Z",
+    "scrapedAt": "2026-12-05T23:41:58.529Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
