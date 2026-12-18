@@ -64,7 +64,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -135,7 +135,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -206,7 +206,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -277,7 +277,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -348,7 +348,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -419,7 +419,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -490,7 +490,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -561,7 +561,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -632,7 +632,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -703,7 +703,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -774,7 +774,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -845,7 +845,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -864,10 +864,24 @@
     "sourceBadge": "K",
     "canonicalId": "solo-max-level-newbie",
     "primaryProvider": "Kiryuu",
-    "mirrors": [],
-    "duplicateCount": 0,
+    "mirrors": [
+      {
+        "provider": "Natsu",
+        "source": "Natsu",
+        "sourceBadge": "N",
+        "title": "Solo Max-Level Newbie",
+        "detailUrl": "https://natsu.one/manga/solo-max-level-newbie/",
+        "image": "https://via.placeholder.com/200x300?text=Solo%20Max-Level%20Newbie",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      }
+    ],
+    "duplicateCount": 1,
     "providers": [
-      "Kiryuu"
+      "Kiryuu",
+      "Natsu"
     ],
     "latestChapter": "Chapter terbaru",
     "latestProvider": "Kiryuu",
@@ -907,7 +921,13 @@
       "protected": false,
       "manualDisabled": false
     },
-    "mirrorHealth": [],
+    "mirrorHealth": [
+      {
+        "provider": "Natsu",
+        "score": 63,
+        "status": "degraded"
+      }
+    ],
     "freshness": {
       "primaryChapter": "Chapter terbaru",
       "latestChapter": "Chapter terbaru",
@@ -916,9 +936,9 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
-    "mergeProviderCount": 1,
-    "mirrorCount": 0,
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
+    "mergeProviderCount": 2,
+    "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
@@ -987,7 +1007,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1058,7 +1078,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1149,7 +1169,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
@@ -1220,7 +1240,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1291,7 +1311,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1362,7 +1382,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1433,7 +1453,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1504,7 +1524,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1575,7 +1595,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1646,7 +1666,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1717,7 +1737,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1788,7 +1808,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1859,7 +1879,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1930,7 +1950,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2001,7 +2021,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2072,7 +2092,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2143,7 +2163,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.221Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2214,7 +2234,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.769Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2305,7 +2325,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
@@ -2376,7 +2396,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2447,7 +2467,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2518,14 +2538,104 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-otonari-no-onee-san-wa-shitai-35",
+    "id": "wurmz-omniscient-first-person-s-viewpoint-35",
+    "title": "Omniscient First-Person's Viewpoint",
+    "image": "https://via.placeholder.com/200x300?text=Omniscient%20First-Person'",
+    "chapter": "Chapter terbaru",
+    "genre": "",
+    "updateTime": "",
+    "updateBucket": "",
+    "detailUrl": "https://wurmz.net/detail/manhwa/strategi-bertahan-hidup-sepuh-mahatahu",
+    "source": "Wurmz",
+    "sourceBadge": "W",
+    "canonicalId": "omniscient-first-person-s-viewpoint",
+    "primaryProvider": "Wurmz",
+    "mirrors": [
+      {
+        "provider": "Wurmz",
+        "source": "Wurmz",
+        "sourceBadge": "W",
+        "title": "Omniscient First-Person's Viewpoint",
+        "detailUrl": "https://wurmz.net/detail/manhwa/strategi-bertahan-hidup-sepuh-mahatahu",
+        "image": "https://via.placeholder.com/200x300?text=Omniscient%20First-Person'",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      }
+    ],
+    "duplicateCount": 1,
+    "providers": [
+      "Wurmz"
+    ],
+    "latestChapter": "Chapter terbaru",
+    "latestProvider": "Wurmz",
+    "latestDetailUrl": "https://wurmz.net/detail/manhwa/strategi-bertahan-hidup-sepuh-mahatahu",
+    "latestImage": "https://via.placeholder.com/200x300?text=Omniscient%20First-Person'",
+    "latestUpdateTime": "",
+    "latestUpdateBucket": "",
+    "latestIsMirror": false,
+    "displayChapter": "Chapter terbaru",
+    "displayProvider": "Wurmz",
+    "primaryProviderHealth": {
+      "id": "wurmz",
+      "name": "Wurmz",
+      "success": 0,
+      "fail": 0,
+      "totalMs": 0,
+      "consecutiveFail": 0,
+      "lastOk": 0,
+      "lastError": "",
+      "lastChecked": 0,
+      "disabledUntil": 0,
+      "disabledReason": "",
+      "reasons": {},
+      "total": 0,
+      "successRate": 0.75,
+      "failureRate": 0,
+      "avgMs": 0,
+      "score": 63,
+      "status": "degraded",
+      "skip": {
+        "skip": false,
+        "reason": "",
+        "disabledUntil": 0,
+        "remainingMs": 0
+      },
+      "persistent": true,
+      "protected": false,
+      "manualDisabled": false
+    },
+    "mirrorHealth": [
+      {
+        "provider": "Wurmz",
+        "score": 63,
+        "status": "degraded"
+      }
+    ],
+    "freshness": {
+      "primaryChapter": "Chapter terbaru",
+      "latestChapter": "Chapter terbaru",
+      "primaryProvider": "Wurmz",
+      "latestProvider": "Wurmz",
+      "latestIsMirror": false,
+      "chapterIsNewer": false
+    },
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
+    "mergeProviderCount": 1,
+    "mirrorCount": 1,
+    "hasFreshMirror": false,
+    "_mergeTotal": 60
+  },
+  {
+    "id": "wurmz-otonari-no-onee-san-wa-shitai-36",
     "title": "Otonari No Onee San Wa Shitai",
     "image": "https://via.placeholder.com/200x300?text=Otonari%20No%20Onee%20San%20Wa%20S",
     "chapter": "Chapter terbaru",
@@ -2608,14 +2718,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-villainess-protects-little-lady-36",
+    "id": "wurmz-villainess-protects-little-lady-37",
     "title": "The Villainess Protects the Little Lady!",
     "image": "https://via.placeholder.com/200x300?text=The%20Villainess%20Protects%20",
     "chapter": "Chapter terbaru",
@@ -2698,14 +2808,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-witch-of-dawn-37",
+    "id": "wurmz-witch-of-dawn-38",
     "title": "The Witch of Dawn",
     "image": "https://via.placeholder.com/200x300?text=The%20Witch%20of%20Dawn",
     "chapter": "Chapter terbaru",
@@ -2788,14 +2898,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-datenshi-chan-wa-ganbarenai-38",
+    "id": "wurmz-datenshi-chan-wa-ganbarenai-39",
     "title": "Datenshi-chan wa Ganbarenai",
     "image": "https://via.placeholder.com/200x300?text=Datenshi-chan%20wa%20Ganbare",
     "chapter": "Chapter terbaru",
@@ -2878,14 +2988,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-tetsui-no-roja-furareta-ato-no-fantasy-39",
+    "id": "wurmz-tetsui-no-roja-furareta-ato-no-fantasy-40",
     "title": "Tetsui no Roja: Furareta Ato no Fantasy",
     "image": "https://via.placeholder.com/200x300?text=Tetsui%20no%20Roja%3A%20Furareta",
     "chapter": "Chapter terbaru",
@@ -2968,24 +3078,24 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-today-s-side-dish-is-mackerel-40",
-    "title": "Today's Side Dish Is Mackerel",
-    "image": "https://via.placeholder.com/200x300?text=Today's%20Side%20Dish%20Is%20Mac",
+    "id": "wurmz-haunted-peak-41",
+    "title": "Haunted Peak",
+    "image": "https://via.placeholder.com/200x300?text=Haunted%20Peak",
     "chapter": "Chapter terbaru",
     "genre": "",
     "updateTime": "",
     "updateBucket": "",
-    "detailUrl": "https://wurmz.net/detail/manhwa/lauk-hari-ini-adalah-ikan-makarel",
+    "detailUrl": "https://wurmz.net/detail/manga/puncak-berhantu",
     "source": "Wurmz",
     "sourceBadge": "W",
-    "canonicalId": "today-s-side-dish-is-mackerel",
+    "canonicalId": "haunted-peak",
     "primaryProvider": "Wurmz",
     "mirrors": [],
     "duplicateCount": 0,
@@ -2994,8 +3104,8 @@
     ],
     "latestChapter": "Chapter terbaru",
     "latestProvider": "Wurmz",
-    "latestDetailUrl": "https://wurmz.net/detail/manhwa/lauk-hari-ini-adalah-ikan-makarel",
-    "latestImage": "https://via.placeholder.com/200x300?text=Today's%20Side%20Dish%20Is%20Mac",
+    "latestDetailUrl": "https://wurmz.net/detail/manga/puncak-berhantu",
+    "latestImage": "https://via.placeholder.com/200x300?text=Haunted%20Peak",
     "latestUpdateTime": "",
     "latestUpdateBucket": "",
     "latestIsMirror": false,
@@ -3039,14 +3149,105 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-high-martial-world-one-hand-to-overwhelm-three-thousand-emperors-41",
+    "id": "wurmz-genius-decided-to-live-ordinary-life-42",
+    "title": "The Genius Decided to Live an Ordinary Life",
+    "image": "https://via.placeholder.com/200x300?text=The%20Genius%20Decided%20to%20Li",
+    "chapter": "Chapter terbaru",
+    "genre": "",
+    "updateTime": "",
+    "updateBucket": "",
+    "detailUrl": "https://wurmz.net/detail/manhwa/sang-jenius-yang-memilih-kehidupan-sederhana",
+    "source": "Wurmz",
+    "sourceBadge": "W",
+    "canonicalId": "genius-decided-to-live-ordinary-life",
+    "primaryProvider": "Wurmz",
+    "mirrors": [
+      {
+        "provider": "Natsu",
+        "source": "Natsu",
+        "sourceBadge": "N",
+        "title": "The Genius Decided to Live an Ordinary Life",
+        "detailUrl": "https://natsu.one/manga/the-genius-decided-to-live-an-ordinary-life/",
+        "image": "https://via.placeholder.com/200x300?text=The%20Genius%20Decided%20to%20Li",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      }
+    ],
+    "duplicateCount": 1,
+    "providers": [
+      "Wurmz",
+      "Natsu"
+    ],
+    "latestChapter": "Chapter terbaru",
+    "latestProvider": "Wurmz",
+    "latestDetailUrl": "https://wurmz.net/detail/manhwa/sang-jenius-yang-memilih-kehidupan-sederhana",
+    "latestImage": "https://via.placeholder.com/200x300?text=The%20Genius%20Decided%20to%20Li",
+    "latestUpdateTime": "",
+    "latestUpdateBucket": "",
+    "latestIsMirror": false,
+    "displayChapter": "Chapter terbaru",
+    "displayProvider": "Wurmz",
+    "primaryProviderHealth": {
+      "id": "wurmz",
+      "name": "Wurmz",
+      "success": 0,
+      "fail": 0,
+      "totalMs": 0,
+      "consecutiveFail": 0,
+      "lastOk": 0,
+      "lastError": "",
+      "lastChecked": 0,
+      "disabledUntil": 0,
+      "disabledReason": "",
+      "reasons": {},
+      "total": 0,
+      "successRate": 0.75,
+      "failureRate": 0,
+      "avgMs": 0,
+      "score": 63,
+      "status": "degraded",
+      "skip": {
+        "skip": false,
+        "reason": "",
+        "disabledUntil": 0,
+        "remainingMs": 0
+      },
+      "persistent": true,
+      "protected": false,
+      "manualDisabled": false
+    },
+    "mirrorHealth": [
+      {
+        "provider": "Natsu",
+        "score": 63,
+        "status": "degraded"
+      }
+    ],
+    "freshness": {
+      "primaryChapter": "Chapter terbaru",
+      "latestChapter": "Chapter terbaru",
+      "primaryProvider": "Wurmz",
+      "latestProvider": "Wurmz",
+      "latestIsMirror": false,
+      "chapterIsNewer": false
+    },
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
+    "mergeProviderCount": 2,
+    "mirrorCount": 1,
+    "hasFreshMirror": false,
+    "_mergeTotal": 60
+  },
+  {
+    "id": "wurmz-high-martial-world-one-hand-to-overwhelm-three-thousand-emperors-43",
     "title": "High-Martial World: One Hand to Overwhelm Three Thousand Emperors!",
     "image": "https://via.placeholder.com/200x300?text=High-Martial%20World%3A%20One%20",
     "chapter": "Chapter terbaru",
@@ -3130,14 +3331,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-gakuen-no-madonna-no-watanabe-san-ga-naze-ka-maishu-yotei-wo-kitekuru-42",
+    "id": "wurmz-gakuen-no-madonna-no-watanabe-san-ga-naze-ka-maishu-yotei-wo-kitekuru-44",
     "title": "Gakuen no Madonna no Watanabe san ga, Naze ka Maishu Yotei wo Kitekuru",
     "image": "https://via.placeholder.com/200x300?text=Gakuen%20no%20Madonna%20no%20Wat",
     "chapter": "Chapter terbaru",
@@ -3221,14 +3422,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-i-played-role-of-adopted-daughter-too-well-43",
+    "id": "wurmz-i-played-role-of-adopted-daughter-too-well-45",
     "title": "I Played The Role of the Adopted Daughter Too Well",
     "image": "https://via.placeholder.com/200x300?text=I%20Played%20The%20Role%20of%20the",
     "chapter": "Chapter terbaru",
@@ -3292,14 +3493,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-though-i-m-homebody-i-found-myself-in-dark-captive-genre-44",
+    "id": "wurmz-though-i-m-homebody-i-found-myself-in-dark-captive-genre-46",
     "title": "Though I'm a Homebody, I Found Myself in a Dark Captive Genre",
     "image": "https://via.placeholder.com/200x300?text=Though%20I'm%20a%20Homebody%2C%20I",
     "chapter": "Chapter terbaru",
@@ -3383,14 +3584,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-shura-youjo-no-eiyuutan-45",
+    "id": "wurmz-shura-youjo-no-eiyuutan-47",
     "title": "Shura Youjo no Eiyuutan",
     "image": "https://via.placeholder.com/200x300?text=Shura%20Youjo%20no%20Eiyuutan",
     "chapter": "Chapter terbaru",
@@ -3454,14 +3655,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-we-re-not-couple-46",
+    "id": "wurmz-we-re-not-couple-48",
     "title": "We're Not a Couple!",
     "image": "https://via.placeholder.com/200x300?text=We're%20Not%20a%20Couple!",
     "chapter": "Chapter terbaru",
@@ -3525,14 +3726,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-you-get-dumb-when-you-re-in-love-47",
+    "id": "wurmz-you-get-dumb-when-you-re-in-love-49",
     "title": "You Get Dumb When You're in Love",
     "image": "https://via.placeholder.com/200x300?text=You%20Get%20Dumb%20When%20You're",
     "chapter": "Chapter terbaru",
@@ -3596,14 +3797,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-golden-handed-baby-fixes-everything-48",
+    "id": "wurmz-golden-handed-baby-fixes-everything-50",
     "title": "The Golden-Handed Baby Fixes Everything!",
     "image": "https://via.placeholder.com/200x300?text=The%20Golden-Handed%20Baby%20F",
     "chapter": "Chapter terbaru",
@@ -3687,14 +3888,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-girl-clumsy-with-her-words-49",
+    "id": "wurmz-girl-clumsy-with-her-words-51",
     "title": "A Girl Clumsy With Her Words",
     "image": "https://via.placeholder.com/200x300?text=A%20Girl%20Clumsy%20With%20Her%20W",
     "chapter": "Chapter terbaru",
@@ -3758,14 +3959,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-sss-class-suicide-hunter-50",
+    "id": "wurmz-sss-class-suicide-hunter-52",
     "title": "SSS-Class Suicide Hunter",
     "image": "https://via.placeholder.com/200x300?text=SSS-Class%20Suicide%20Hunter",
     "chapter": "Chapter terbaru",
@@ -3849,14 +4050,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-rewriting-my-third-life-51",
+    "id": "wurmz-rewriting-my-third-life-53",
     "title": "Rewriting My Third Life",
     "image": "https://via.placeholder.com/200x300?text=Rewriting%20My%20Third%20Life",
     "chapter": "Chapter terbaru",
@@ -3940,14 +4141,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-dr-doctor-who-sees-new-future-52",
+    "id": "wurmz-dr-doctor-who-sees-new-future-54",
     "title": "Dr. A Doctor Who Sees a New Future",
     "image": "https://via.placeholder.com/200x300?text=Dr.%20A%20Doctor%20Who%20Sees%20a%20",
     "chapter": "Chapter terbaru",
@@ -4011,14 +4212,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-nishuume-cheat-no-tensei-madoushi-saikyou-ga-1000-nengo-ni-tensei-shitara-jinsei-yoyu-sugimashita-53",
+    "id": "wurmz-nishuume-cheat-no-tensei-madoushi-saikyou-ga-1000-nengo-ni-tensei-shitara-jinsei-yoyu-sugimashita-55",
     "title": "Nishuume Cheat no Tensei Madoushi 〜Saikyou ga 1000-nengo ni Tensei Shitara, Jinsei Yoyū Sugimashita〜",
     "image": "https://via.placeholder.com/200x300?text=Nishuume%20Cheat%20no%20Tensei",
     "chapter": "Chapter terbaru",
@@ -4082,14 +4283,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-dr-shin-seonhan-who-sees-future-54",
+    "id": "wurmz-dr-shin-seonhan-who-sees-future-56",
     "title": "Dr. Shin Seonhan Who Sees the Future",
     "image": "https://via.placeholder.com/200x300?text=Dr.%20Shin%20Seonhan%20Who%20See",
     "chapter": "Chapter terbaru",
@@ -4153,14 +4354,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-why-am-i-priest-lady-after-traveling-through-time-at-highest-level-55",
+    "id": "wurmz-why-am-i-priest-lady-after-traveling-through-time-at-highest-level-57",
     "title": "Why Am I a Priest Lady After Traveling Through Time at the Highest Level?",
     "image": "https://via.placeholder.com/200x300?text=Why%20Am%20I%20a%20Priest%20Lady%20A",
     "chapter": "Chapter terbaru",
@@ -4224,14 +4425,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-mob-kousei-no-ore-demo-boukensha-ni-nareba-riajuu-ni-naremasuka-56",
+    "id": "wurmz-mob-kousei-no-ore-demo-boukensha-ni-nareba-riajuu-ni-naremasuka-58",
     "title": "Mob Kousei no Ore Demo Boukensha ni Nareba Riajuu ni Naremasuka?",
     "image": "https://via.placeholder.com/200x300?text=Mob%20Kousei%20no%20Ore%20Demo%20B",
     "chapter": "Chapter terbaru",
@@ -4315,14 +4516,14 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
   {
-    "id": "wurmz-haimiya-senpai-wa-kowakute-kawaii-57",
+    "id": "wurmz-haimiya-senpai-wa-kowakute-kawaii-59",
     "title": "Haimiya-senpai wa Kowakute Kawaii",
     "image": "https://via.placeholder.com/200x300?text=Haimiya-senpai%20wa%20Kowaku",
     "chapter": "Chapter terbaru",
@@ -4386,149 +4587,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
-    "mergeProviderCount": 1,
-    "mirrorCount": 0,
-    "hasFreshMirror": false,
-    "_mergeTotal": 60
-  },
-  {
-    "id": "wurmz-upper-class-society-58",
-    "title": "Upper Class Society",
-    "image": "https://via.placeholder.com/200x300?text=Upper%20Class%20Society",
-    "chapter": "Chapter terbaru",
-    "genre": "",
-    "updateTime": "",
-    "updateBucket": "",
-    "detailUrl": "https://wurmz.net/detail/manhwa/masyarakat-bangsawan-xv1",
-    "source": "Wurmz",
-    "sourceBadge": "W",
-    "canonicalId": "upper-class-society",
-    "primaryProvider": "Wurmz",
-    "mirrors": [],
-    "duplicateCount": 0,
-    "providers": [
-      "Wurmz"
-    ],
-    "latestChapter": "Chapter terbaru",
-    "latestProvider": "Wurmz",
-    "latestDetailUrl": "https://wurmz.net/detail/manhwa/masyarakat-bangsawan-xv1",
-    "latestImage": "https://via.placeholder.com/200x300?text=Upper%20Class%20Society",
-    "latestUpdateTime": "",
-    "latestUpdateBucket": "",
-    "latestIsMirror": false,
-    "displayChapter": "Chapter terbaru",
-    "displayProvider": "Wurmz",
-    "primaryProviderHealth": {
-      "id": "wurmz",
-      "name": "Wurmz",
-      "success": 0,
-      "fail": 0,
-      "totalMs": 0,
-      "consecutiveFail": 0,
-      "lastOk": 0,
-      "lastError": "",
-      "lastChecked": 0,
-      "disabledUntil": 0,
-      "disabledReason": "",
-      "reasons": {},
-      "total": 0,
-      "successRate": 0.75,
-      "failureRate": 0,
-      "avgMs": 0,
-      "score": 63,
-      "status": "degraded",
-      "skip": {
-        "skip": false,
-        "reason": "",
-        "disabledUntil": 0,
-        "remainingMs": 0
-      },
-      "persistent": true,
-      "protected": false,
-      "manualDisabled": false
-    },
-    "mirrorHealth": [],
-    "freshness": {
-      "primaryChapter": "Chapter terbaru",
-      "latestChapter": "Chapter terbaru",
-      "primaryProvider": "Wurmz",
-      "latestProvider": "Wurmz",
-      "latestIsMirror": false,
-      "chapterIsNewer": false
-    },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
-    "mergeProviderCount": 1,
-    "mirrorCount": 0,
-    "hasFreshMirror": false,
-    "_mergeTotal": 60
-  },
-  {
-    "id": "wurmz-defending-villain-s-innocence-59",
-    "title": "Defending the Villain's Innocence",
-    "image": "https://via.placeholder.com/200x300?text=Defending%20the%20Villain's%20",
-    "chapter": "Chapter terbaru",
-    "genre": "",
-    "updateTime": "",
-    "updateBucket": "",
-    "detailUrl": "https://wurmz.net/detail/manhwa/membela-ketidakbersalahan-sang-penjahat",
-    "source": "Wurmz",
-    "sourceBadge": "W",
-    "canonicalId": "defending-villain-s-innocence",
-    "primaryProvider": "Wurmz",
-    "mirrors": [],
-    "duplicateCount": 0,
-    "providers": [
-      "Wurmz"
-    ],
-    "latestChapter": "Chapter terbaru",
-    "latestProvider": "Wurmz",
-    "latestDetailUrl": "https://wurmz.net/detail/manhwa/membela-ketidakbersalahan-sang-penjahat",
-    "latestImage": "https://via.placeholder.com/200x300?text=Defending%20the%20Villain's%20",
-    "latestUpdateTime": "",
-    "latestUpdateBucket": "",
-    "latestIsMirror": false,
-    "displayChapter": "Chapter terbaru",
-    "displayProvider": "Wurmz",
-    "primaryProviderHealth": {
-      "id": "wurmz",
-      "name": "Wurmz",
-      "success": 0,
-      "fail": 0,
-      "totalMs": 0,
-      "consecutiveFail": 0,
-      "lastOk": 0,
-      "lastError": "",
-      "lastChecked": 0,
-      "disabledUntil": 0,
-      "disabledReason": "",
-      "reasons": {},
-      "total": 0,
-      "successRate": 0.75,
-      "failureRate": 0,
-      "avgMs": 0,
-      "score": 63,
-      "status": "degraded",
-      "skip": {
-        "skip": false,
-        "reason": "",
-        "disabledUntil": 0,
-        "remainingMs": 0
-      },
-      "persistent": true,
-      "protected": false,
-      "manualDisabled": false
-    },
-    "mirrorHealth": [],
-    "freshness": {
-      "primaryChapter": "Chapter terbaru",
-      "latestChapter": "Chapter terbaru",
-      "primaryProvider": "Wurmz",
-      "latestProvider": "Wurmz",
-      "latestIsMirror": false,
-      "chapterIsNewer": false
-    },
-    "scrapedAt": "2026-12-17T21:41:51.770Z",
+    "scrapedAt": "2026-12-18T01:08:22.222Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
