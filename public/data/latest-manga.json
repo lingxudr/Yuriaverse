@@ -64,7 +64,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.696Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -135,7 +135,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -206,7 +206,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -277,7 +277,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -348,7 +348,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -419,7 +419,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -490,7 +490,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -561,7 +561,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -632,7 +632,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -703,7 +703,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -774,7 +774,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -845,7 +845,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -916,7 +916,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.407Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -987,7 +987,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1058,7 +1058,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1077,10 +1077,24 @@
     "sourceBadge": "K",
     "canonicalId": "lookism",
     "primaryProvider": "Kiryuu",
-    "mirrors": [],
-    "duplicateCount": 0,
+    "mirrors": [
+      {
+        "provider": "Natsu",
+        "source": "Natsu",
+        "sourceBadge": "N",
+        "title": "Lookism",
+        "detailUrl": "https://natsu.one/manga/lookism/",
+        "image": "https://via.placeholder.com/200x300?text=Lookism",
+        "chapter": "Chapter terbaru",
+        "genre": "",
+        "updateTime": "",
+        "updateBucket": ""
+      }
+    ],
+    "duplicateCount": 1,
     "providers": [
-      "Kiryuu"
+      "Kiryuu",
+      "Natsu"
     ],
     "latestChapter": "Chapter terbaru",
     "latestProvider": "Kiryuu",
@@ -1120,7 +1134,13 @@
       "protected": false,
       "manualDisabled": false
     },
-    "mirrorHealth": [],
+    "mirrorHealth": [
+      {
+        "provider": "Natsu",
+        "score": 63,
+        "status": "degraded"
+      }
+    ],
     "freshness": {
       "primaryChapter": "Chapter terbaru",
       "latestChapter": "Chapter terbaru",
@@ -1129,9 +1149,9 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
-    "mergeProviderCount": 1,
-    "mirrorCount": 0,
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
+    "mergeProviderCount": 2,
+    "mirrorCount": 1,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
@@ -1200,7 +1220,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1271,7 +1291,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1342,7 +1362,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1413,7 +1433,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1484,7 +1504,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1555,7 +1575,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1626,7 +1646,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1697,7 +1717,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1768,7 +1788,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1839,7 +1859,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1910,7 +1930,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -1981,7 +2001,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2052,7 +2072,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2123,7 +2143,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2194,7 +2214,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2265,7 +2285,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2336,7 +2356,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2407,7 +2427,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2478,7 +2498,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2549,7 +2569,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2620,7 +2640,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2691,7 +2711,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2762,7 +2782,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2833,7 +2853,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2904,7 +2924,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -2975,7 +2995,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.697Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3046,7 +3066,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3117,7 +3137,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3188,7 +3208,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3259,7 +3279,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3330,7 +3350,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3401,7 +3421,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3472,7 +3492,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3543,7 +3563,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3634,7 +3654,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 2,
     "mirrorCount": 1,
     "hasFreshMirror": false,
@@ -3705,7 +3725,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3776,7 +3796,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3847,7 +3867,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3918,7 +3938,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -3989,7 +4009,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4008,24 +4028,10 @@
     "sourceBadge": "W",
     "canonicalId": "like-chilling-flame",
     "primaryProvider": "Wurmz",
-    "mirrors": [
-      {
-        "provider": "Natsu",
-        "source": "Natsu",
-        "sourceBadge": "N",
-        "title": "Like a Chilling Flame",
-        "detailUrl": "https://natsu.one/manga/like-a-chilling-flame/",
-        "image": "https://via.placeholder.com/200x300?text=Like%20a%20Chilling%20Flame",
-        "chapter": "Chapter terbaru",
-        "genre": "",
-        "updateTime": "",
-        "updateBucket": ""
-      }
-    ],
-    "duplicateCount": 1,
+    "mirrors": [],
+    "duplicateCount": 0,
     "providers": [
-      "Wurmz",
-      "Natsu"
+      "Wurmz"
     ],
     "latestChapter": "Chapter terbaru",
     "latestProvider": "Wurmz",
@@ -4065,13 +4071,7 @@
       "protected": false,
       "manualDisabled": false
     },
-    "mirrorHealth": [
-      {
-        "provider": "Natsu",
-        "score": 63,
-        "status": "degraded"
-      }
-    ],
+    "mirrorHealth": [],
     "freshness": {
       "primaryChapter": "Chapter terbaru",
       "latestChapter": "Chapter terbaru",
@@ -4080,9 +4080,9 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
-    "mergeProviderCount": 2,
-    "mirrorCount": 1,
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
+    "mergeProviderCount": 1,
+    "mirrorCount": 0,
     "hasFreshMirror": false,
     "_mergeTotal": 60
   },
@@ -4151,7 +4151,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4222,7 +4222,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
@@ -4293,7 +4293,7 @@
       "latestIsMirror": false,
       "chapterIsNewer": false
     },
-    "scrapedAt": "2026-12-24T16:58:56.698Z",
+    "scrapedAt": "2026-12-24T21:51:24.408Z",
     "mergeProviderCount": 1,
     "mirrorCount": 0,
     "hasFreshMirror": false,
